@@ -1,0 +1,22 @@
+body { font-family: system-ui, sans-serif; background: #111; color: #eee; margin: 0; padding: 12px; }
+#tap-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.85); display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 1.4rem; z-index: 100; cursor: pointer; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+h1 { margin: 0; font-size: 1.4rem; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+.controls label { display: flex; align-items: center; gap: 4px; font-size: .85rem; }
+button { background: #333; color: #fff; border: 1px solid #555; padding: 6px 12px; border-radius: 4px; cursor: pointer; }
+button.secondary { background: #222; }
+#playhead-wrap { height: 6px; background: #222; margin: 8px 0; position: relative; }
+#playhead { position: absolute; top: 0; left: 0; height: 100%; width: 2px; background: #0f0; }
+.chair { margin: 8px 0; padding: 8px; background: #1a1a1a; border-radius: 4px; }
+.chair-header { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 6px; font-size: .85rem; }
+.steps { display: flex; gap: 2px; }
+.step { width: 28px; height: 28px; background: #333; border-radius: 2px; cursor: pointer; }
+.step.on { background: #0a0; }
+.step.current { outline: 2px solid #ff0; }
+#keys { display: flex; flex-wrap: wrap; gap: 2px; margin-top: 8px; }
+.key { width: 32px; height: 48px; background: #fff; color: #000; text-align: center; line-height: 48px; font-size: .7rem; border-radius: 2px; cursor: pointer; user-select: none; }
+.key.black { background: #222; color: #fff; height: 32px; }
+.key.pressed { background: #0f0; }
+#punch { font-size: .75rem; opacity: .7; margin-top: 16px; }
+.missing { color: #f66; }
